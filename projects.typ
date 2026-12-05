@@ -40,7 +40,6 @@
   url: "https://github.com/Github11200/Posturai",
   linkName: "GitHub",
 )
-- Built a Next.js posture monitor with MediaPipe and browser-based ONNX inference for live webcam feedback and audio alerts
-- Used shoulder-centered data augmentation to generate *2,000 pose samples* from 200 images, making the test accuracy go from *70%* to *81%*
-- Trained a PyTorch classifier on *132 pose features*, then exported it to ONNX for browser inference
-- Tracked sitting, break, and bad-posture intervals in local Dexie storage to power session analytics
+- Built a Next.js posture monitor with MediaPipe and browser-based ONNX inference, giving live webcam feedback and audio alerts without sending video off the device
+- Trained a PyTorch classifier on 132 pose features and exported it to ONNX, so the model runs fully in the browser
+- Raised test accuracy from *70% to 81%* by augmenting 200 images into 2,000 shoulder-centered pose samples, fixing bias toward the original framing

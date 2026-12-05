@@ -15,7 +15,7 @@
     personal-site: personal-site,
     accent-color: "#26428b",
     font: "New Computer Modern",
-    font-size: 9.75pt,
+    font-size: 9.25pt,
     paper: "us-letter",
     author-position: left,
     personal-info-position: left,
@@ -33,15 +33,15 @@
 == Experience
 
 #work(
-  title: "Perception Engineer",
+  title: "Perception Lead",
   company: "WATonomous",
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
-- Cut BEVFusion inference latency *25%* (43 to 32 ms) by adding ResNet-50 support, making camera processing 2.47x faster
-- Built a two-stage PyTorch training pipeline that cached LiDAR features and fine-tuned 7.1M parameters on a single GPU
-- Integrated a TensorRT/CUDA segmentation head that produces six-class road maps from camera and LiDAR inputs
-- Removed 240,000 sigmoid evaluations per frame by thresholding segmentation logits directly in a CUDA kernel
+- Created a C++/CUDA SemVecNet inference pipeline from scratch, converting multi-camera and LiDAR data into Bird's Eye View (BEV) semantic maps and lane polylines for detecting and driving within lanes
+- Reduced full-pipeline runtime by *80%* from *500 to 100 ms* with 2 CUDA kernels; fused camera resize, normalization, and tensor conversion to cut preprocessing *94%* from *51 to 3.2 ms/frame*
+- Implemented a ROS 2 C++ node to synchronize camera images, calibration, LiDAR, and coordinate-frame transforms; it also converted predicted polylines into Lanelet2 messages and published 3 outputs: maps, markers, and semantic previews
+- Accelerated BEVFusion by *25%* from *43 to 32 ms* by adding ResNet-50 support, making camera processing *2.47× faster*
 
 #work(
   title: "Embedded Controls Software Engineer",

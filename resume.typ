@@ -27,7 +27,7 @@
 
 #edu(
   institution: "University of Waterloo",
-  degree: "BASc, Honours Computer Engineering (Co-op) · Seeking Summer 2027 Co-op",
+  degree: "BASc, Honours Computer Engineering (Co-op)",
   dates: dates-helper(start-date: "September 2026", end-date: "April 2031 (Expected)"),
 )
 
@@ -35,7 +35,7 @@
 
 #work(
   title: "Perception Lead",
-  company: "WATonomous (30-Student Team, Full-Scale Level 4 Self-Driving Car) · Lead 2–5 Engineers",
+  company: "WATonomous (Full-Scale Level 4 Self-Driving Car)",
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
@@ -57,7 +57,7 @@
 
 #work(
   title: "Lead Software Engineer",
-  company: "Seaquam Robotics (Student Robotics Club)",
+  company: "Seaquam Robotics",
   location: "Delta, BC",
   dates: dates-helper(start-date: "October 2023", end-date: "June 2026"),
 )

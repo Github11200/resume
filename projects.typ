@@ -22,7 +22,7 @@
   link2Name: "Blog Post",
 )
 - Built a *1,300-line* C++ compiler with a *40-token* lexer, recursive-descent parser, and C++ code generation
-- Designed *13 AST node types* for variables, functions, pointers, conditionals, loops, and *5 data types*
+- Designed *13 abstract syntax tree (AST) node types* for variables, functions, pointers, conditionals, loops, and *5 data types*
 
 #project(
   name: "Lynx (Automated Note Organizer)",

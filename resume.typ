@@ -27,25 +27,26 @@
 
 #edu(
   institution: "University of Waterloo",
-  degree: "Bachelor of Computer Engineering",
+  degree: "BASc, Honours Computer Engineering (Co-op) · Seeking Summer 2027 Co-op",
+  dates: dates-helper(start-date: "September 2026", end-date: "April 2031 (Expected)"),
 )
 
 == Experience
 
 #work(
   title: "Perception Lead",
-  company: "WATonomous",
+  company: "WATonomous (30-Student Team, Full-Scale Level 4 Self-Driving Car) · Lead 2–5 Engineers",
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
-- Created a C++/CUDA SemVecNet inference pipeline from scratch, converting multi-camera and LiDAR data into Bird's Eye View (BEV) semantic maps and lane polylines for detecting and driving within lanes
 - Reduced full-pipeline runtime by *80%* from *500 to 100 ms* with 2 CUDA kernels; fused camera resize, normalization, and tensor conversion to cut preprocessing *94%* from *51 to 3.2 ms/frame*
+- Created a C++/CUDA SemVecNet inference pipeline from scratch, converting multi-camera and LiDAR data into Bird's Eye View (BEV) semantic maps and lane polylines for detecting and driving within lanes
 - Implemented a ROS 2 C++ node to synchronize camera images, calibration, LiDAR, and coordinate-frame transforms; it also converted predicted polylines into Lanelet2 messages and published 3 outputs: maps, markers, and semantic previews
 - Accelerated BEVFusion by *25%* from *43 to 32 ms* by adding ResNet-50 support, making camera processing *2.47× faster*
 
 #work(
   title: "Embedded Controls Software Engineer",
-  company: "Seaquam Robotics",
+  company: "9181C C-Channel (VEX Robotics Competition Team)",
   location: "Delta, BC",
   dates: dates-helper(start-date: "October 2021", end-date: "June 2026"),
 )
@@ -56,13 +57,13 @@
 
 #work(
   title: "Lead Software Engineer",
-  company: "Seaquam Robotics",
+  company: "Seaquam Robotics (Student Robotics Club)",
   location: "Delta, BC",
   dates: dates-helper(start-date: "October 2023", end-date: "June 2026"),
 )
-- Led 4 developers in connecting awards, events, and history pages to a shared Deno backend for dynamic content updates
+- Architected a shared Deno backend powering the awards, events, and history pages, leading 4 developers on the integration
 - Cut manual data entry by *50%* with a Deno and TypeScript backend aggregating team, event, and award data from 3 sources
-- Reduced website updates from weeks to 60 minutes with a React and Tauri desktop content management system (CMS)
+- Reduced website updates from weeks to 60 minutes with a React and Tauri desktop content management system (CMS) (#link("https://github.com/Github11200/Seaquam-Robotics-Backend")[GitHub])
 - Cut third-party API response time from roughly *500 ms to 100–200 ms* by caching responses in the Deno backend
 
 

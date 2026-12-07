@@ -9,7 +9,7 @@
   linkName: "GitHub",
 )
 - Built drive-to-point PID and drive-to-pose lookahead controllers with odometry, drift compensation, and a 10 ms control loop
-- Interpolated look up table that uses a Cubic spline to calculate PID gains prior to every movement
+- Built an interpolated lookup table that uses cubic splines to compute PID gains before every movement
 - Generated 2D cubic Bézier paths with 0.25-inch waypoints and acceleration limits; used RAMSETE with odometry based pose error to correct linear and angular velocity before feedforward wheel commands
 - Built a custom self-registering C++ test harness with *89 tests* covering PID, geometry, Bézier curves, and interpolation
 
@@ -21,8 +21,8 @@
   url2: "https://jinay-patel.vercel.app/blog/creating-verbosity",
   link2Name: "Blog Post",
 )
-- Built a compiler with lexing, recursive-descent parsing, and C++ code generation for a custom language
-- Implemented variables, functions, pointers, loops, and arithmetic with an AST and Pratt expression parser
+- Built a *1,300-line* C++ compiler with a *40-token* lexer, recursive-descent parser, and C++ code generation
+- Designed *13 AST node types* for variables, functions, pointers, conditionals, loops, and *5 data types*
 
 #project(
   name: "Lynx (Automated Note Organizer)",

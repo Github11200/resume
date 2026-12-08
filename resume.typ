@@ -34,7 +34,7 @@
 == Experience
 
 #work(
-  title: "Perception Lead",
+  title: "Perception Lead/Member",
   company: "WATonomous (Full-Scale Level 4 Self-Driving Car)",
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),

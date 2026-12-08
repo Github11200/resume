@@ -9,7 +9,7 @@
 #show: doc => {
   resume(
     author: name,
-    pronouns: [*Robotics World Champion*],
+    pronouns: [*Robotics & Systems Engineer*],
     email: email,
     github: github,
     personal-site: personal-site,

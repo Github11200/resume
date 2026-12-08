@@ -9,7 +9,7 @@
 #show: doc => {
   resume(
     author: name,
-    pronouns: [*Robotics & Systems Engineer*],
+    pronouns: [*Robotics World Champion*],
     email: email,
     github: github,
     personal-site: personal-site,
@@ -39,10 +39,10 @@
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
-- Reduced full-pipeline runtime by *80%* from *500 to 100 ms* with 2 CUDA kernels; fused camera resize, normalization, and tensor conversion to cut preprocessing *94%* from *51 to 3.2 ms/frame*
-- Created a C++/CUDA SemVecNet inference pipeline from scratch, converting multi-camera and LiDAR data into Bird's Eye View (BEV) semantic maps and lane polylines for detecting and driving within lanes
-- Implemented a ROS 2 C++ node to synchronize camera images, calibration, LiDAR, and coordinate-frame transforms; it also converted predicted polylines into Lanelet2 messages and published 3 outputs: maps, markers, and semantic previews
-- Accelerated BEVFusion by *25%* from *43 to 32 ms* by adding ResNet-50 support, making camera processing *2.47× faster*
+- Built *SemVecNet* HD vector mapping (C++/CUDA/TensorRT): HRNet labels 6–8 cameras, LiDAR inherits the labels to form a Bird's-Eye View (BEV) semantic map, decoded into lane-divider, boundary, and centerline polylines
+- Integrated it as a ROS 2 lanelets node: approximate-time camera/LiDAR sync, calibration + tf2 poses, pairing centerlines with nearest left/right boundaries into Lanelet2 maps, markers, and a semantic preview
+- Cut SemVecNet inference *80%* (*500 → 100 ms*, Nsight-profiled) with 2 fused CUDA kernels (camera resize/normalize/HWC→NCHW; LiDAR projection): preprocessing down *94%* (*51 → 3.2 ms/frame*)
+- Added ResNet-50 support to BEVFusion, an alternative BEV model: *25%* faster (*43 → 32 ms*), camera processing *2.47× faster*
 
 #work(
   title: "Embedded Controls Software Engineer",

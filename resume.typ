@@ -38,9 +38,9 @@
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
-- Implemented C++/CUDA/TensorRT perception inference for *SemVecNet*, a published model that draws lane maps from 6–8 cameras and LiDAR so the car can localize and plan routes around lane dividers, boundaries, and centerlines in a bird's-eye view
-- Integrated the lane map into the car's ROS 2 system as Lanelet2 maps with sensor fusion matching 6–8 camera feeds and LiDAR readings in time using calibration data while pairing centerlines with nearest boundaries and publishing markers and a preview
-- Cut inference by *80%* from *500 to 100 ms* with Nsight profiling by fusing camera resizing and normalization with LiDAR projection into 2 GPU kernels and keeping sensor data on the GPU so it runs live on the car's RTX 4090 instead of Python
+- Implemented C++/CUDA/TensorRT perception inference for *SemVecNet*, a published model that draws lane maps from 6–8 cameras and LiDAR for localization and route planning around lane dividers, boundaries, and centerlines in a bird's-eye view
+- Integrated the lane map into the car's ROS 2 system as Lanelet2 maps with sensor fusion matching 6–8 camera feeds and LiDAR readings in time using calibration data
+- Cut inference by *80%* from *500 to 100 ms* with Nsight profiling by fusing camera and LiDAR processing into 2 GPU kernels and keeping sensor data on the GPU so it runs live on the car's RTX 4090
 - Added ResNet-50 support to BEVFusion and cut inference *25%* from *43 to 32 ms* with camera processing *2.47× faster*
 
 #work(
@@ -60,8 +60,8 @@
   location: "Delta, BC",
   dates: dates-helper(start-date: "October 2023", end-date: "June 2026"),
 )
-- Architected a shared Deno and TypeScript backend serving the awards, events, and history pages online and led *4 developers* integrating team, event, and award data from *3 sources* with cached API responses
-- Cut manual data entry by *50%* with a Deno and TypeScript backend aggregating team, event, and award data from 3 sources
+- Architected a Deno and TypeScript backend serving the awards, events, and history pages and led *4 developers* integrating team, event, and award data from *3 sources* with cached API responses
+- Cut manual data entry by *50%* by aggregating team, event, and award data from 3 sources
 - Reduced manual website updates from weeks to *60 minutes* by building a React and Tauri desktop content management system
 - Cut third-party API response time from roughly *500 ms to 100–200 ms* by caching API responses inside the Deno backend
 

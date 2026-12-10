@@ -28,7 +28,7 @@
 #edu(
   institution: "University of Waterloo",
   degree: "BASc, Honours Computer Engineering (Co-op)",
-  dates: dates-helper(start-date: "September 2026", end-date: "April 2031 (Expected)"),
+  dates: dates-helper(start-date: "September 2026", end-date: "April 2031"),
 )
 
 == Experience

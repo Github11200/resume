@@ -9,7 +9,7 @@
 #show: doc => {
   resume(
     author: name,
-    pronouns: [*Robotics World Champion*],
+    pronouns: [*Computer Engineering Co-op*],
     email: email,
     github: github,
     personal-site: personal-site,
@@ -39,10 +39,10 @@
   location: "Waterloo, ON",
   dates: dates-helper(start-date: "September 2026", end-date: "Present"),
 )
-- Built *SemVecNet* HD vector mapping (C++/CUDA/TensorRT): HRNet labels 6–8 cameras, LiDAR inherits the labels to form a Bird's-Eye View (BEV) semantic map, decoded into lane-divider, boundary, and centerline polylines
-- Integrated it as a ROS 2 lanelets node: approximate-time camera/LiDAR sync, calibration + tf2 poses, pairing centerlines with nearest left/right boundaries into Lanelet2 maps, markers, and a semantic preview
-- Cut SemVecNet inference *80%* (*500 → 100 ms*, Nsight-profiled) with 2 fused CUDA kernels (camera resize/normalize/HWC→NCHW; LiDAR projection): preprocessing down *94%* (*51 → 3.2 ms/frame*)
-- Added ResNet-50 support to BEVFusion, an alternative BEV model: *25%* faster (*43 → 32 ms*), camera processing *2.47× faster*
+- Implemented C++/CUDA/TensorRT inference for *SemVecNet*, a published model that draws lane maps from 6–8 cameras and LiDAR so the car can localize and plan routes around lane dividers, boundaries, and centerlines in a bird's-eye view
+- Integrated the lane map into the car's ROS 2 system as Lanelet2 maps with sensor fusion matching 6–8 camera feeds and LiDAR readings in time using calibration data while pairing centerlines with nearest boundaries and publishing markers and a preview
+- Cut inference by *80%* from *500 to 100 ms* with Nsight profiling by fusing camera resizing and normalization with LiDAR projection into 2 GPU kernels and keeping sensor data on the GPU so it runs live on the car's RTX 4090 instead of Python
+- Added ResNet-50 support to BEVFusion and cut inference *25%* from *43 to 32 ms* with camera processing *2.47× faster*
 
 #work(
   title: "Embedded Controls Software Engineer",
@@ -51,9 +51,9 @@
   dates: dates-helper(start-date: "October 2021", end-date: "June 2026"),
 )
 - Achieved a *100% autonomous win rate* across 15+ matches with C++ PID control, odometry, and automatic corrections
-- Increased movement accuracy by *200%* with errors under 1 inch by using a cubic-spline lookup table to tune PID constants
-- Earned *3 Robotics Programming Awards* for innovative motion control algorithms and technical documentation
-- Won the world championship Excellence Award and provincial championship Excellence award, recognizing overall robot design, programming, and competitive performance among *20,000+ teams* worldwide
+- Reduced movement error to *under 1 inch* by automatically scheduling PID gains from a cubic-spline lookup table each drive
+- Earned *3 Robotics Programming Awards* for innovative robot motion control algorithms and technical documentation
+- Won the World Championship and Provincial Championship *Excellence Awards* recognizing overall robot design, programming, and competitive performance out of *20,000+ teams* worldwide in the VEX Robotics Competition with team 9181C
 
 #work(
   title: "Lead Software Engineer",
@@ -61,14 +61,15 @@
   location: "Delta, BC",
   dates: dates-helper(start-date: "October 2023", end-date: "June 2026"),
 )
-- Architected a shared Deno backend powering the awards, events, and history pages, leading 4 developers on the integration
+- Architected a shared Deno and TypeScript backend serving the awards, events, and history pages online and led *4 developers* integrating team, event, and award data from *3 sources* with cached API responses inside the backend for the team
 - Cut manual data entry by *50%* with a Deno and TypeScript backend aggregating team, event, and award data from 3 sources
-- Reduced website updates from weeks to 60 minutes with a React and Tauri desktop content management system (CMS) (#link("https://github.com/Github11200/Seaquam-Robotics-Backend")[GitHub])
-- Cut third-party API response time from roughly *500 ms to 100–200 ms* by caching responses in the Deno backend
+- Reduced manual website updates from weeks to *60 minutes* by building a React and Tauri desktop content management system
+- Cut third-party API response time from roughly *500 ms to 100–200 ms* by caching API responses inside the Deno backend
 
 
 #include "projects.typ"
 
 == Skills
-*Languages*: C/C++ (5 years), JavaScript/TypeScript (6 years), Python (5 years), Rust (3 years) \
-*Technologies*: PyTorch, LangChain, Mastra, CMake, CUDA, React, Svelte, Next.JS, Tailwind CSS, Git, Docker, Linux, ROS2
+*Languages*: C/C++ (5 years), Python (5 years), JavaScript/TypeScript (6 years) \
+*Technologies*: ROS 2, CUDA, TensorRT, PyTorch, Lanelet2, BEVFusion, ONNX, MediaPipe, CMake, Nsight, Git, Linux, Deno \
+*Methods*: PID, odometry, RAMSETE, sensor fusion, computer vision, drift compensation, cubic Bézier paths, pose tracking

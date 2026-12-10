@@ -9,7 +9,7 @@
   linkName: "GitHub",
 )
 - Built PID controllers for driving to precise points and poses with odometry and drift compensation in a *10 ms* control loop
-- Generated 2D cubic Bézier paths with *0.25-inch* waypoint spacing and acceleration limits and used RAMSETE with odometry pose error to correct linear and angular velocity before sending feedforward wheel commands to precise points and poses
+- Generated motion-planning paths with 2D cubic Bézier curves at *0.25-inch* waypoint spacing and acceleration limits and used RAMSETE with odometry pose error to correct linear and angular velocity before sending feedforward wheel commands to precise points and poses
 - Built a custom self-registering C++ test harness with *89 tests* for PID drive tests, geometry, Bézier curves, and interpolation
 
 #project(
@@ -38,5 +38,6 @@
   linkName: "GitHub",
 )
 - Built a Next.js posture monitor with MediaPipe computer vision pose tracking on *132* webcam pose features that runs in the browser and gives live webcam feedback and sounds audio alerts when posture slips without sending video off the device
-- Trained a PyTorch classifier on *132* webcam pose features and exported it to ONNX to run fully in the browser on the device
-- Raised test accuracy from *70% to 81%* by growing 200 webcam images into 2,000 shoulder-centered pose samples for training
+- Trained and evaluated a PyTorch classifier on *132* webcam pose features and exported it to ONNX to run fully in the browser on the device
+- Raised test accuracy from *70% to 81%* by building a training data pipeline growing 200 webcam images into 2,000 shoulder-centered pose samples for training
+
